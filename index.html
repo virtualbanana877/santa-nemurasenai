@@ -2,6 +2,17 @@
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>サンタを眠らせない</title>
+<meta name="description" content="サンタのまぶたが閉じる前に起こせ！初日の出まで耐えたらクリア。">
+<link rel="icon" type="image/png" href="santa-icon.png">
+<link rel="apple-touch-icon" href="santa-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://virtualbanana877.github.io/santa-nemurasenai/">
+<meta property="og:title" content="サンタを眠らせない">
+<meta property="og:description" content="サンタのまぶたが閉じる前に起こせ！初日の出まで耐えたらクリア。">
+<meta property="og:image" content="https://virtualbanana877.github.io/santa-nemurasenai/santa-thumbnail.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="claude:search" content="サンタのまぶたが落ちないようにタップで起こし続けるワンタップゲーム。クリスマスを何秒延ばせるかを競う。眠気が進むと初日の出や門松が現れてお正月になる。">
 <link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&display=swap" rel="stylesheet">
 <style>
@@ -104,7 +115,7 @@ setTimeout(()=>{const p=Math.floor(pt);if(p>best){best=p;try{localStorage.setIte
 $('pt').textContent=p+'pt';$('score').textContent=left(t*2);$('h1').textContent=win?'初日の出クリア！':'明けましておめでとう';$('h2').textContent=win?'サンタは起きたまま新年を迎えた（+300pt）':'クリスマスが終わってしまった…';
 $('rank').textContent=p>=600?'伝説のクリスマス守護者':p>=350?'サンタの親友':p>=150?'いい感じのクリスマス守り人':'まだまだクリスマス初心者';
 $('stats').innerHTML=`ギリギリ生還 ${saves}回　差し入れ ${used}回<br>ベスト ${best}pt`;
-$('share').href='https://twitter.com/intent/tweet?text='+encodeURIComponent(`${win?'初日の出までサンタを起こした！':'クリスマスを'+left(t*2)+'延ばした！'} ${p}pt ギリギリ生還${saves}回 #サンタを眠らせない`);
+$('share').href='https://twitter.com/intent/tweet?text='+encodeURIComponent(`${win?'初日の出までサンタを起こした！':'クリスマスを'+left(t*2)+'延ばした！'} ${p}pt ギリギリ生還${saves}回 #サンタを眠らせない https://virtualbanana877.github.io/santa-nemurasenai/`);
 $('end').hidden=false},2000)}
 function loop(now){const dt=Math.min((now-last)/1000,.05);last=now;
 if(state==='play'){t+=dt;pt+=mult()*2*dt;bore=Math.max(0,bore-dt/6);
